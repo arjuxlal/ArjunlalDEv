@@ -169,6 +169,14 @@
   z-index: 10001;
 }
 
+/* Hide cursor dots on mobile and tablet */
+@media (max-width: 1024px) {
+  .cursor-dot, 
+  .cursor-dot-main {
+    display: none !important;
+  }
+}
+
 /* Updated About Section */
 .about-grid {
   display: grid;
